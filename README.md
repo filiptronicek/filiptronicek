@@ -1,6 +1,6 @@
 # Hi everyone :wave:
 
-I'm a Czechia software engineer hacking things together @ [OpenAI](https://openai.com).
+I'm a Czech software engineer hacking things together @ [OpenAI](https://openai.com).
 
 
 <details>
